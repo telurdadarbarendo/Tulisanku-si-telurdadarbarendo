@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diary Pastelku</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: #ffeef6;
+      color: #444;
+    }
+    header {
+      background-color: #ffcce5;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+      border-bottom: 3px solid #ff99cc;
+    }
+    nav {
+      text-align: center;
+      background: #ffd6eb;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #cc0066;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff3399;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border: 2px dashed #ffb6d9;
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #cc0066;
+    }
+    .card p {
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #ff99cc;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .btn:hover {
+      background: #ff66b2;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ffd6eb;
+      margin-top: 30px;
+      color: #cc0066;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🌸 Diary Pastelku 🌸
+  </header>  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">Tentang</a>
+    <a href="#posts">Tulisan</a>
+  </nav>  <div class="container" id="home">
+    <h1>Selamat datang di Diary Pastelku 💕</h1>
+    <p>Ini adalah tempat aku menulis cerita, perasaan, dan mungkin sedikit mimpi. Semuanya dengan warna pastel yang manis ✨</p>
+  </div>  <div class="container" id="posts">
+    <h1>Tulisan Terbaru</h1>
+    <div class="card">
+      <h2>Judul Cerita Pertama</h2>
+      <p>Ini kutipan singkat dari cerita pertama. Kalau penasaran, klik tombol di bawah yaa...</p>
+      <a href="#" class="btn">Baca Selengkapnya</a>
+    </div><div class="card">
+  <h2>Judul Cerita Kedua</h2>
+  <p>Ini kutipan singkat dari cerita kedua. Masih penuh warna pastel dan rasa manis kehidupan.</p>
+  <a href="#" class="btn">Baca Selengkapnya</a>
+</div>
+
+  </div>  <div class="container" id="about">
+    <h1>Tentang Aku</h1>
+    <p>Hai 🌸 Aku suka menulis cerita, diary, dan menuangkan kata-kata di sini. Blog ini jadi rumah kecilku untuk menyimpan semua tulisan imut dan manis 💖</p>
+  </div>  <footer>
+    🌷 Dibuat dengan cinta pastel olehku 🌷
+  </footer>
+</body>
+</html>
